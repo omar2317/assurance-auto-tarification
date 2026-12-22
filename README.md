@@ -98,6 +98,7 @@ Ouvrir une fois le tarificateur dans Excel après `excel.py` pour calculer les f
 - **Contrats courts :** leur fréquence apparente est plus élevée (14,0 % sous trois mois, 5,5 % sur un an). L'hypothèse d'un risque proportionnel au temps n'est qu'approchée.
 - **Bonus-malus :** en France, il s'applique selon une règle réglementaire. Un tarif réel le séparerait de la prime de base.
 - **Données anciennes :** les régions sont celles d'avant 2016 et les marques sont codées. Ces primes ne sont pas utilisables commercialement.
+- 
 
 ## Sources
 
