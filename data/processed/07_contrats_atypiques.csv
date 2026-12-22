@@ -1,0 +1,9 @@
+id_contrat,nb_sinistres,exposition,age_conducteur,bonus_malus,marque,densite,region
+2241683,16,0.33,52,50,B1,824,Languedoc-Roussillon
+3253234,11,0.08,53,50,B1,824,Languedoc-Roussillon
+3254353,11,0.07,53,50,B1,824,Languedoc-Roussillon
+2248174,9,0.08,52,50,B1,824,Languedoc-Roussillon
+2239279,8,0.41,52,50,B1,824,Languedoc-Roussillon
+2216294,6,0.33,52,50,B1,824,Languedoc-Roussillon
+93954,5,1.0,67,50,B2,4762,Provence-Alpes-Cotes-D'Azur
+2277762,5,0.08,52,50,B1,824,Languedoc-Roussillon
